@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HURRY! Only 13 Gifts Left! | MrBeast Christmas Giveaway</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="claim">
+  <div class="snow-layer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span class="ticker-item">⚡ HURRY!! ONLY 13 GIFTS LEFT!! ⚡ CLAIM BEFORE THEY ARE ALL GONE!! 🎄</span>
+        <span class="ticker-item">🔥 87 OF 100 ALREADY CLAIMED 🔥 ENTER YOUR DETAILS RIGHT NOW!! 🎁</span>
+        <span class="ticker-item">⚡ HURRY!! ONLY 13 GIFTS LEFT!! ⚡ CLAIM BEFORE THEY ARE ALL GONE!! 🎄</span>
+        <span class="ticker-item">🔥 87 OF 100 ALREADY CLAIMED 🔥 ENTER YOUR DETAILS RIGHT NOW!! 🎁</span>
+      </div>
+    </div>
+    <button type="button" class="motion-toggle" data-motion-toggle>⏸ Pause</button>
+  </header>
+
+  <main class="page-wrap">
+    <p class="flash-pill">🚨 FINAL STEP — ALMOST SOLD OUT!! 🚨</p>
+
+    <div class="beast-stage beast-stage--compact">
+      <span class="speech-bubble">HURRY!!<br>ALMOST GONE!!</span>
+
+      <div class="beast-face-wrap">
+        <svg class="santa-hat" viewBox="0 0 260 150" aria-hidden="true">
+          <path d="M22 118 C48 26, 152 4, 232 58 C206 60, 198 78, 224 102 C164 114, 92 122, 22 118 Z" fill="#e60023" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M168 30 C198 34, 220 48, 234 62" fill="none" stroke="#ff5c6c" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+          <rect x="8" y="102" width="194" height="36" rx="18" fill="#ffffff" stroke="#d9e2ec" stroke-width="4"/>
+          <circle cx="228" cy="90" r="24" fill="#ffffff" stroke="#d9e2ec" stroke-width="4"/>
+        </svg>
+        <img
+          class="beast-face"
+          src="me-beast.png"
+          width="864"
+          height="1152"
+          fetchpriority="high"
+          alt="MrBeast urging you to claim before the gifts run out"
+        >
+      </div>
+    </div>
+
+    <div class="counter-box">
+      <p class="counter-kicker">🔥 LIVE* CHRISTMAS GIFT COUNTER 🔥</p>
+      <div class="counter-row">
+        <span class="counter-number">13</span>
+        <span class="counter-label">GIFTS STILL LEFT!</span>
+      </div>
+      <p class="counter-meta">87 of 100 already claimed — don't miss out!</p>
+      <div class="progress-track" role="progressbar" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100" aria-label="87 out of 100 gifts claimed">
+        <div class="progress-fill"></div>
+      </div>
+    </div>
+
+    <form id="claim-form" class="claim-form" action="confirmed.html" method="get">
+      <h1 class="form-heading">ENTER YOUR INFO TO CLAIM #88!!</h1>
+
+      <div class="field-group">
+        <label class="field-label" for="name">Your Name <span class="req-star" aria-hidden="true">*</span></label>
+        <input
+          class="form-input"
+          id="name"
+          name="name"
+          type="text"
+          required
+          maxlength="80"
+          autocomplete="name"
+          enterkeyhint="next"
+          data-error="name-error"
+          placeholder="Enter your full name..."
+        >
+        <div id="name-error" class="error-msg">
+          <span role="img" aria-label="Error">❌</span> Please enter your name.
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="email">Your Email Address <span class="req-star" aria-hidden="true">*</span></label>
+        <span id="email-hint" class="field-hint">Format: you@example.com</span>
+        <input
+          class="form-input"
+          id="email"
+          name="email"
+          type="email"
+          required
+          autocomplete="email"
+          autocorrect="off"
+          autocapitalize="none"
+          spellcheck="false"
+          enterkeyhint="done"
+          aria-describedby="email-hint"
+          data-error="email-error"
+          placeholder="you@example.com"
+        >
+        <div id="email-error" class="error-msg">
+          <span role="img" aria-label="Error">❌</span> Enter an email address in the format you@example.com.
+        </div>
+      </div>
+
+      <button class="cta-btn" type="submit">🎁 LOCK IN MY FREE GIFT!! 🎁</button>
+    </form>
+
+    <p class="countdown-strip">
+      <span>⏳ RESERVATION HELD FOR</span>
+      <span class="countdown-clock" data-countdown>04:59</span>
+    </p>
+
+    <ul class="trust-bar" role="list">
+      <li class="trust-badge">✅ 100% LEGIT</li>
+      <li class="trust-badge">🎅 SANTA VERIFIED</li>
+      <li class="trust-badge">🔒 TOTALLY NOT SPAM</li>
+    </ul>
+
+    <footer class="page-footer">
+      <a class="secondary-link" href="index.html">← Back to giveaway home</a>
+    </footer>
+  </main>
+</body>
+</html>
